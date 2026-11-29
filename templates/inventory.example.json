@@ -1,0 +1,38 @@
+{
+  "schema": "documentation-example-not-deployment-input",
+  "msk": {
+    "ipv4": "192.0.2.10",
+    "domain": "msk.example.com",
+    "panel_domain": "panel.msk.example.com",
+    "client_domain": "connect.example.com",
+    "domain_role": "technical hostname and HTTPS reverse relay; not client Endpoint"
+  },
+  "branches": {
+    "fi": {
+      "ipv4": "198.51.100.20",
+      "panel_domain": "panel.fi.example.com",
+      "awg_tag": "awg-fi",
+      "awg_port": 51832,
+      "client_subnet": "10.204.0.0/24",
+      "relay_path": "/relay-fi",
+      "chisel_server_port": 18084,
+      "reverse_port": 14444,
+      "exit_port": 14443,
+      "exit_inbound_tag": "exit-fi-reality",
+      "msk_outbound_tag": "exit-fi"
+    },
+    "nl": {
+      "ipv4": "203.0.113.30",
+      "panel_domain": "panel.nl.example.com",
+      "awg_tag": "awg-nl",
+      "awg_port": 51833,
+      "client_subnet": "10.205.0.0/24",
+      "relay_path": "/relay-nl",
+      "chisel_server_port": 18085,
+      "reverse_port": 14445,
+      "exit_port": 14443,
+      "exit_inbound_tag": "exit-nl-reality",
+      "msk_outbound_tag": "exit-nl"
+    }
+  }
+}

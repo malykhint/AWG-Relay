@@ -1,0 +1,20 @@
+{
+  "containers": [{
+    "container": "__AWG_CONTAINER_ID__",
+    "__AWG_PROTOCOL_OBJECT_KEY__": {
+      "last_config": __LAST_CONFIG_JSON_STRING__,
+      "isThirdPartyConfig": true,
+      "port": "__AWG_PORT__",
+      "transport_proto": "udp",
+      "protocol_version": "__CLIENT_PROTOCOL_VERSION__"
+    }
+  }],
+  "defaultContainer": "__AWG_CONTAINER_ID__",
+  "description": "__PROFILE_NAME__",
+  "name": "__PROFILE_NAME__",
+  "displayName": "__PROFILE_NAME__",
+  "nameOverriddenByUser": true,
+  "hostName": "__MSK_DOMAIN__",
+  "dns1": "1.1.1.1",
+  "dns2": "9.9.9.9"
+}

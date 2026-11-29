@@ -1,0 +1,4 @@
+[
+  {"tag":"moscow-direct","protocol":"freedom","settings":{}},
+  {"tag":"vpn-block","protocol":"blackhole","settings":{}}
+]

@@ -1,0 +1,26 @@
+[Unit]
+Description=VPN reverse connector __BRANCH__ to Moscow
+After=network-online.target x-ui.service
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/vpn-relay/client.env
+Environment=CHISEL_WS_TIMEOUT=8s
+ExecStart=/usr/local/bin/chisel client --fingerprint __CHISEL_FINGERPRINT__ --keepalive 20s --max-retry-interval 15s https://__MSK_DOMAIN__/relay-__BRANCH__ R:127.0.0.1:__REVERSE_PORT__:127.0.0.1:14443
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+{
+  "access": "/var/log/x-ui/access.log",
+  "error": "/var/log/x-ui/error.log",
+  "loglevel": "warning"
+}

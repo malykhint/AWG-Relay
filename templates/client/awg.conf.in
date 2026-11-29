@@ -1,0 +1,15 @@
+# Name = __PROFILE_NAME__
+# STRUCTURE ONLY. Preserve all fields from a real panel export.
+[Interface]
+PrivateKey = __CLIENT_PRIVATE_KEY__
+Address = __CLIENT_ADDRESS__
+DNS = 1.1.1.1, 9.9.9.9
+MTU = 1280
+__OBFUSCATION_FIELDS_FROM_PANEL__
+
+[Peer]
+PublicKey = __AWG_SERVER_PUBLIC_KEY__
+PresharedKey = __AWG_PRESHARED_KEY__
+AllowedIPs = 0.0.0.0/0
+Endpoint = __CLIENT_DOMAIN__:__AWG_PORT__
+PersistentKeepalive = 25

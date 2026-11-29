@@ -1,0 +1,5 @@
+{
+  "__RELAY_AUTH_USER__:__RELAY_AUTH_PASSWORD__": [
+    "^R:127\\.0\\.0\\.1:__REVERSE_PORT_REGEX__$"
+  ]
+}

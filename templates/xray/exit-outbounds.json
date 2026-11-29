@@ -1,0 +1,17 @@
+[
+  {
+    "tag": "exit-adguard",
+    "protocol": "freedom",
+    "settings": {
+      "redirect": "127.0.0.1:5353",
+      "finalRules": [{
+        "action": "allow",
+        "network": "tcp,udp",
+        "ip": ["127.0.0.1/32"],
+        "port": "5353"
+      }]
+    }
+  },
+  {"tag": "exit-direct", "protocol": "freedom", "settings": {}},
+  {"tag": "exit-block", "protocol": "blackhole", "settings": {}}
+]

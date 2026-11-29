@@ -1,0 +1,35 @@
+{
+  "http": {"address": "127.0.0.1:3000"},
+  "users": [{"name": "admin", "password": "__ADGUARD_BCRYPT_HASH__"}],
+  "auth_attempts": 5,
+  "block_auth_min": 15,
+  "dns": {
+    "bind_hosts": ["127.0.0.1"],
+    "port": 5353,
+    "upstream_dns": [
+      "https://dns.cloudflare.com/dns-query",
+      "https://dns.quad9.net/dns-query"
+    ],
+    "bootstrap_dns": ["1.1.1.1", "9.9.9.9"],
+    "allowed_clients": ["127.0.0.1"],
+    "cache_size": 4194304,
+    "ratelimit": 100,
+    "refuse_any": true
+  },
+  "filtering": {"protection_enabled": true, "filtering_enabled": true},
+  "filters": [
+    {
+      "enabled": true,
+      "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+      "name": "AdGuard DNS filter",
+      "id": 1
+    },
+    {
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt",
+      "name": "HaGeZi Pro Mini",
+      "id": 2
+    }
+  ],
+  "schema_version": 32
+}

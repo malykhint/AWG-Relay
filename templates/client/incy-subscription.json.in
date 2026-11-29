@@ -1,0 +1,8 @@
+{
+  "type": "amneziawg",
+  "version": 1,
+  "servers": [
+    {"name": "🇫🇮 Финляндия", "config": "__FI_AWG_INI_BASE64URL__"},
+    {"name": "🇳🇱 Нидерланды", "config": "__NL_AWG_INI_BASE64URL__"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "tag": "exit-__BRANCH__",
+  "protocol": "vless",
+  "settings": {
+    "vnext": [{
+      "address": "127.0.0.1",
+      "port": __REVERSE_PORT__,
+      "users": [{
+        "id": "__VLESS_UUID__",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+      }]
+    }]
+  },
+  "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+      "serverName": "__REALITY_SERVER_NAME__",
+      "fingerprint": "chrome",
+      "password": "__REALITY_PUBLIC_KEY__",
+      "publicKey": "__REALITY_PUBLIC_KEY__",
+      "shortId": "__REALITY_SHORT_ID__",
+      "spiderX": "/"
+    }
+  }
+}

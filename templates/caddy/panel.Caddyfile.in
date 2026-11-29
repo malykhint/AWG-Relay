@@ -1,0 +1,19 @@
+# Alternative to Nginx. Verify syntax against the installed Caddy release.
+# If containerized: mount the trust file and keep Caddyfile persisted on host.
+__EXIT_PANEL_DOMAIN__ {
+    tls {
+        ca https://acme-v02.api.letsencrypt.org/directory
+    }
+    @management remote_ip __ADMIN_CIDR__ __MSK_IP__ __EXIT_IP__
+    handle @management {
+        reverse_proxy https://__PANEL_BACKEND_IP__:2053 {
+            transport http {
+                tls_trust_pool file __PANEL_CA_PATH_IN_CADDY__
+                tls_server_name __EXIT_PANEL_DOMAIN__
+            }
+        }
+    }
+    handle {
+        respond "Forbidden" 403
+    }
+}

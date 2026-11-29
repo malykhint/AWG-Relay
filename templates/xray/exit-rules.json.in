@@ -1,0 +1,19 @@
+[
+  {
+    "type": "field",
+    "inboundTag": ["exit-__BRANCH__-reality"],
+    "port": "53",
+    "outboundTag": "exit-adguard"
+  },
+  {
+    "type": "field",
+    "inboundTag": ["exit-__BRANCH__-reality"],
+    "ip": ["geoip:private"],
+    "outboundTag": "exit-block"
+  },
+  {
+    "type": "field",
+    "inboundTag": ["exit-__BRANCH__-reality"],
+    "outboundTag": "exit-direct"
+  }
+]

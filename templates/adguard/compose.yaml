@@ -1,0 +1,16 @@
+services:
+  adguard:
+    image: adguard/adguardhome:v0.107.80
+    container_name: vpn-adguard
+    restart: unless-stopped
+    network_mode: host
+    mem_limit: 192m
+    memswap_limit: 256m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    volumes:
+      - ./work:/opt/adguardhome/work
+      - ./conf:/opt/adguardhome/conf

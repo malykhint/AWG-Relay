@@ -1,0 +1,27 @@
+# Generated files and secrets: keep actual deployments outside this repository.
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.openclaw/
+.env
+.env.*
+!.env.example
+private/
+private-profiles/
+rendered/
+backups/
+secrets/
+*.db
+*.db-*
+*.sqlite*
+*.key
+*.pem
+*.vpn
+*.log
+*.tar*
+*.zip
+# All conf files here are templates; real profiles must stay elsewhere.
+*.conf
+!templates/**/*.conf
+memory/

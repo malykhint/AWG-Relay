@@ -1,0 +1,13 @@
+# Inside the HTTPS server for the MSK VPN hostname; never log the secret URL.
+location = /subscriptions/__SUBSCRIPTION_TOKEN__ {
+    alias /var/lib/vpn-subscriptions/pixel9a.json;
+    default_type application/json;
+    access_log off;
+    error_log /dev/null crit;
+    add_header Cache-Control "no-store" always;
+    add_header X-Robots-Tag "noindex, nofollow" always;
+    add_header Referrer-Policy "no-referrer" always;
+    add_header profile-title "base64:UGl4ZWwgOWE=" always;
+    add_header profile-update-interval "24" always;
+    limit_except GET { deny all; }
+}

@@ -1,0 +1,16 @@
+# Merge into an existing Fail2ban configuration; do not overwrite other jails.
+# Verify support in the installed Fail2ban version and inspect the real firewall.
+[sshd]
+enabled = true
+backend = systemd
+port = __SSH_PORT__
+maxretry = 4
+findtime = 10m
+bantime = 7d
+bantime.increment = true
+bantime.formula = ban.Time * (2 ** ban.Count)
+bantime.maxtime = 30d
+bantime.rndtime = 10m
+# Preserve the distribution's supported banaction or explicitly choose a tested
+# one. Do not assume that a jail marked "active" has installed working rules.
+# Review ignoreip locally; do not paste broad RFC1918 ranges without need.
